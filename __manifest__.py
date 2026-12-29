@@ -6,7 +6,7 @@
     'category': 'Inventory/Inventory',
     'author': 'Wonderbrands',
     'license': 'LGPL-3',
-    'depends': ['wmds'],
+    'depends': ['wb_sale_wholesale_approval', 'wmds'],
     'data': [
         'security/ir.model.access.csv',
         'views/bin_views.xml',
